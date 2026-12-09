@@ -1,0 +1,6 @@
+{
+  "name": "ASGAURD - AI Landslide Early Warning & Response System",
+  "description": "Disaster management command center with GIS risk mapping, real-time explainable risk engine, scenario simulator, emergency priority ranking, and field reporting for Northeast India.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
